@@ -19,20 +19,20 @@ end
 class Orq < Formula
   desc "Orchestra on the command line"
   homepage "https://github.com/Chubby-Studio/orchestra"
-  version "0.1.0"
+  version "0.1.1"
 
   depends_on :macos
 
   on_arm do
-    url "https://api.github.com/repos/Chubby-Studio/orchestra/releases/assets/922811258",
+    url "https://api.github.com/repos/Chubby-Studio/orchestra/releases/assets/922867690",
         using: GitHubPrivateAssetDownloadStrategy
-    sha256 "fd6db89f8fa83712c76174cfff2bb0562180f739c240b264ba8207835cbd6541"
+    sha256 "07cc65b532761889072d5f739074ef5f826797b2c842ca8fa68771ab0be43dde"
   end
 
   on_intel do
-    url "https://api.github.com/repos/Chubby-Studio/orchestra/releases/assets/922811835",
+    url "https://api.github.com/repos/Chubby-Studio/orchestra/releases/assets/922868510",
         using: GitHubPrivateAssetDownloadStrategy
-    sha256 "b80e24fab49bafdac5d776672b45aacc5fb603606cb5d2d928dd4a575d267034"
+    sha256 "8f4e5fa5336cdbb3718a9b4264b9647adaf685d88f21e252f715a81173ff3a62"
   end
 
   def install

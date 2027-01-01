@@ -4,18 +4,18 @@
 class Orq < Formula
   desc "Orchestra on the command line"
   homepage "https://chubby.studio"
-  version "0.1.12"
+  version "0.1.13"
 
   depends_on :macos
 
   on_arm do
-    url "https://github.com/chubby-studio/homebrew-tap/releases/download/orq-v0.1.12/orq-0.1.12-darwin-arm64.tar.gz"
-    sha256 "08a16b49c689fd97c51948e3ce3923ed2068c3562350e4180032800288470c88"
+    url "https://github.com/chubby-studio/homebrew-tap/releases/download/orq-v0.1.13/orq-0.1.13-darwin-arm64.tar.gz"
+    sha256 "fd5d2428d68211bc5532822f4349468375d92859393210aea01c4addf31f412f"
   end
 
   on_intel do
-    url "https://github.com/chubby-studio/homebrew-tap/releases/download/orq-v0.1.12/orq-0.1.12-darwin-x64.tar.gz"
-    sha256 "8198948cf00d26d207e40c4f0a465b0d0cdaa3e13106cc29c43fb569e517fff6"
+    url "https://github.com/chubby-studio/homebrew-tap/releases/download/orq-v0.1.13/orq-0.1.13-darwin-x64.tar.gz"
+    sha256 "4ec1fd181cab881f0582ab7aec6eefc53ac6684316e0c1965b08c50cf29d4ba0"
   end
 
   def install
